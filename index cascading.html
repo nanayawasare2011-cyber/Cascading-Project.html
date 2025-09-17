@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            /* The Animation code */
+            @keyframes moving background{
+                0%  {background-position: 0% 0%;}
+                50% {background-position: 100% 0%;}
+                100% {background-position: 0% 0%;}
+            }
+            
+            /* The element to apply the animation to */
+            div {
+                width: 500px;
+                height: 500px;
+                background-image: url("marble.jpg"); /* sample image */
+            background-color: aqua;
+            background-size: 200% 200%; /* makes movement clear */
+            background-repeat: no-repeat;
+            animation-name: movingBackground;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Cascading Background Image Effect</h2>
+        <div></div>
+
+    </body>
+</html>
